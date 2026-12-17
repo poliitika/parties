@@ -1,0 +1,131 @@
+{
+  "country_code": "ee",
+  "sources": ["https://ariregister.rik.ee/est/political_party"],
+  "retrieved_on": "2026-12-17",
+  "parties": {
+    "ee:reg:80053370": {
+      "name": "Eesti Keskerakond",
+      "status": "registered"
+    },
+    "ee:reg:80643657": {
+      "name": "Eesti Rahvuslased ja Konservatiivid",
+      "status": "registered"
+    },
+    "ee:reg:80589722": {
+      "name": "Eesti Rahvusliberaalid - Vabaerakond",
+      "status": "registered"
+    },
+    "ee:reg:80043147": {
+      "name": "Eesti Reformierakond",
+      "status": "registered"
+    },
+    "ee:reg:80060022": {
+      "name": "Eesti Vasakliit",
+      "status": "registered"
+    },
+    "ee:reg:80040344": {
+      "name": "EKRE - Eesti Konservatiivne Rahvaerakond",
+      "status": "registered"
+    },
+    "ee:reg:80551335": {
+      "name": "Erakond Eesti 200",
+      "status": "registered"
+    },
+    "ee:reg:80223139": {
+      "name": "Erakond Eestimaa Rohelised",
+      "status": "registered"
+    },
+    "ee:reg:80608655": {
+      "name": "Erakond Parempoolsed",
+      "status": "registered"
+    },
+    "ee:reg:80243584": {
+      "name": "ISAMAA Erakond",
+      "status": "registered"
+    },
+    "ee:reg:80626222": {
+      "name": "KOOS Erakond",
+      "status": "registered"
+    },
+    "ee:reg:80052459": {
+      "name": "Sotsiaaldemokraatlik Erakond",
+      "status": "registered"
+    },
+    "ee:reg:80374223": {
+      "name": "Rahva Ühtsuse Erakond",
+      "status": "registered"
+    },
+    "ee:reg:80051885": {
+      "name": "Eesti Iseseisvuspartei",
+      "status": "deregistered"
+    },
+    "ee:reg:80053772": {
+      "name": "Eesti Koonderakond",
+      "status": "deregistered"
+    },
+    "ee:reg:80168417": {
+      "name": "Eesti Pensionäride Erakond",
+      "status": "deregistered"
+    },
+    "ee:reg:80051862": {
+      "name": "Eesti Vabaduspartei - Põllumeeste Kogu",
+      "status": "deregistered"
+    },
+    "ee:reg:80366548": {
+      "name": "Eesti Vabaerakond",
+      "status": "deregistered"
+    },
+    "ee:reg:80557923": {
+      "name": "Elurikkuse Erakond",
+      "status": "deregistered"
+    },
+    "ee:reg:80060832": {
+      "name": "Erakond Eesti Kristlikud Demokraadid",
+      "status": "deregistered"
+    },
+    "ee:reg:80154680": {
+      "name": "Erakond Eestimaa Ühtsus",
+      "status": "deregistered"
+    },
+    "ee:reg:80039766": {
+      "name": "Erakond Isamaaliit",
+      "status": "deregistered"
+    },
+    "ee:reg:80557886": {
+      "name": "Erakond Rahva Tahe",
+      "status": "deregistered"
+    },
+    "ee:reg:80131035": {
+      "name": "erakond Res Publica",
+      "status": "deregistered"
+    },
+    "ee:reg:80010691": {
+      "name": "Erakond Uus Eesti",
+      "status": "deregistered"
+    },
+    "ee:reg:80022725": {
+      "name": "Konstitutsioonierakond",
+      "status": "deregistered"
+    },
+    "ee:reg:80053499": {
+      "name": "LIBERTAS EESTI Erakond",
+      "status": "deregistered"
+    },
+    "ee:reg:80139628": {
+      "name": "Vabariiklik Partei",
+      "status": "deregistered"
+    },
+    "ee:reg:80140212": {
+      "name": "Vene Balti Erakond Eestis",
+      "status": "deregistered"
+    },
+    "ee:reg:80057600": {
+      "name": "VENE ERAKOND EESTIS",
+      "status": "deregistered"
+    },
+    "ee:reg:80035685": {
+      "name": "VENE ÜHTSUSPARTEI",
+      "status": "deregistered"
+    }
+  }
+}

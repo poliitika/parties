@@ -1,0 +1,21 @@
+# Political parties
+
+[Production setup and examples: PHP · Node.js · Python](docs/USAGE.md)
+
+One UTF-8 snapshot per country: `data/<country_code>.json`. Read `parties` as a map from legal entity ID to official `name` and registration `status`. A name change does not change the ID. Do not infer historical names, political succession or individual membership from this snapshot.
+
+## Estonia (`ee`)
+
+[Data](data/ee.json) · [JSON Schema](parties.schema.json) · [Estonian e-Business Register](https://ariregister.rik.ee/est/political_party)
+
+`ee:reg:80043147` identifies Eesti Reformierakond. Preserve all eight digits of the registration code as text. `registered` and `deregistered` refer to the two sections of the directory on the snapshot date. The directory is not a complete history of every party that has existed in Estonia.
+
+## Updating Estonia
+
+Run `python3 -B -m unittest discover -s tools` and `python3 -I tools/update_ee.py` from the repository root. The importer reads only the party directory, never party membership lists. It stops if an existing ID disappears. An unchanged snapshot retains its original retrieval date.
+
+[GitHub Actions](.github/workflows/update-ee.yml) checks the source on Mondays at 05:17 UTC or on manual dispatch. Changes are proposed for review on `update/ee`, never merged automatically. Reserve this branch for automation. The repository must allow GitHub Actions to create pull requests. Scheduled runs in public repositories can be disabled after 60 days of inactivity.
+
+## Corrections
+
+Optional `flags` describe open questions, not confirmed errors. [Report an issue, add a flag or submit a correction](docs/CONTRIBUTING.md).
