@@ -1,12 +1,15 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Registered and deregistered political parties",
+  "$defs": {
+    "source": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"}
+  },
   "type": "object",
   "additionalProperties": false,
   "required": ["country_code", "sources", "retrieved_on", "parties"],
   "properties": {
     "country_code": {"type": "string", "pattern": "^[a-z]{2}$", "description": "Lowercase ISO 3166-1 alpha-2 code."},
-    "sources": {"type": "array", "minItems": 1, "items": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"}},
+    "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source"}},
     "retrieved_on": {"type": "string", "format": "date"},
     "parties": {
       "type": "object",
@@ -21,6 +24,13 @@
         "type": "object",
         "additionalProperties": false,
         "required": ["name", "status"],
+        "dependentRequired": {
+          "registered_on": ["registry_source"],
+          "deregistered_on": ["registry_source"],
+          "former_names": ["registry_source"]
+        },
+        "if": {"required": ["deregistered_on"]},
+        "then": {"properties": {"status": {"const": "deregistered"}}},
         "properties": {
           "flags": {
             "type": "array",
@@ -32,15 +42,25 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["name", "status"]},
+                "field": {"enum": ["name", "status", "registry_source", "registered_on", "deregistered_on", "former_names"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
-                "source": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"}
+                "source": {"$ref": "#/$defs/source"}
               }
             }
           },
           "name": {"type": "string", "pattern": "\\S", "description": "Official name in the register, in the original language."},
-          "status": {"enum": ["registered", "deregistered"]}
+          "status": {"enum": ["registered", "deregistered"]},
+          "registry_source": {"$ref": "#/$defs/source"},
+          "registered_on": {"type": "string", "format": "date", "description": "Registration of the legal entity, not its founding date."},
+          "deregistered_on": {"type": "string", "format": "date"},
+          "former_names": {
+            "description": "Former registered names of this same legal entity. Order does not imply effective dates.",
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"type": "string", "pattern": "\\S"}
+          }
         }
       }
     }

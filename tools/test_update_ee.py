@@ -31,13 +31,19 @@ class RegistryTest(unittest.TestCase):
                 self.assertEqual(data['parties']['ee:reg:80000002']['status'], 'deregistered')
                 flags = [{'field': 'name', 'checked_on': '1999-12-01', 'comment': 'Check spelling.',
                           'source': update.SOURCE}]
-                data['parties']['ee:reg:80000001']['flags'] = flags
+                history = {'registered_on': '1998-05-01', 'former_names': ['First name'],
+                           'registry_source': 'https://example.org/correction'}
+                data['parties']['ee:reg:80000001'].update(history, flags=flags)
+                data['parties']['ee:reg:80000002']['deregistered_on'] = '1999-01-01'
                 data['sources'].append('https://example.org/correction')
                 data['retrieved_on'] = '2000-01-01'
                 original = json.dumps(data)
                 path.write_text(original)
                 update.update(PAGE)
-                for invalid in [PAGE.replace('80000002', '80000001'),
+                for invalid in [PAGE.replace('A &amp; B', 'First name'),
+                                PAGE.replace('80000002', '80000000').replace('80000001', '80000002')
+                                    .replace('80000000', '80000001'),
+                                PAGE.replace('80000002', '80000001'),
                                 PAGE.replace('80000002', '80000003'), PAGE.replace('<tr>', '<tr hidden>')]:
                     with self.assertRaises(ValueError):
                         update.update(invalid)
@@ -48,3 +54,6 @@ class RegistryTest(unittest.TestCase):
                 party = updated['parties']['ee:reg:80000001']
                 self.assertEqual(party['name'], 'A and B')
                 self.assertEqual(party['flags'], flags)
+                for field, value in history.items():
+                    self.assertEqual(party[field], value)
+                self.assertEqual(updated['parties']['ee:reg:80000002']['deregistered_on'], '1999-01-01')

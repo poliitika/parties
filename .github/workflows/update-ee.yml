@@ -23,4 +23,4 @@ jobs:
           add-paths: data/ee.json
           title: Update the Estonian party register
           commit-message: Update party register
-          body: Check the changes against https://ariregister.rik.ee/est/political_party before merging.
+          body: Check https://ariregister.rik.ee/est/political_party and review the linked entity records for dates, former names and any merger evidence before merging.

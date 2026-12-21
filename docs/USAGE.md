@@ -47,6 +47,8 @@ data = json.loads(Path('data/ee.json').read_text(encoding='utf-8'))
 print(data['parties']['ee:reg:80043147']['name'])
 ```
 
+The published `v0.1.0` pin above provides `name` and `status`. Historical fields in the working snapshot are not part of that release. Keep the existing pin until a newer release and its digest have been reviewed.
+
 ## Upgrades
 
 Check the [version policy](https://github.com/poliitika/.github/blob/main/docs/RELEASES.md) and changed country codes. A release changing only another country needs no update here. To upgrade, review the matching schema and `flags`, change the pin and checksum, then test and deploy. Roll back by restoring both pins.

@@ -2,13 +2,17 @@
 
 [Production setup and examples: PHP · Node.js · Python](docs/USAGE.md)
 
-One UTF-8 snapshot per country: `data/<country_code>.json`. Read `parties` as a map from legal entity ID to official `name` and registration `status`. A name change does not change the ID. Do not infer historical names, political succession or individual membership from this snapshot.
+One UTF-8 snapshot per country: `data/<country_code>.json`. Read `parties` as a map from legal entity ID to official `name` and registration `status`. A name change does not change the ID. A historical name, a legal merger and political continuity are different claims. The snapshot does not establish individual membership.
 
 ## Estonia (`ee`)
 
 [Data](data/ee.json) · [JSON Schema](parties.schema.json) · [Estonian e-Business Register](https://ariregister.rik.ee/est/political_party)
 
 `ee:reg:80043147` identifies Eesti Reformierakond. Preserve all eight digits of the registration code as text. `registered` and `deregistered` refer to the two sections of the directory on the snapshot date. The directory is not a complete history of every party that has existed in Estonia.
+
+## Registry history
+
+When available, `registry_source` links to the entity record. `registered_on` and `deregistered_on` are dates in the legal register, not founding dates or the duration of a political movement. `former_names` lists names recorded for the **same registration code**. It is not a dated timeline. Never select a ballot label by array position or match a party solely by name. Missing history means unverified here, not that no earlier name or predecessor existed.
 
 ## Updating Estonia
 

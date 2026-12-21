@@ -34,8 +34,12 @@ def update(page):
     if data['country_code'] != 'ee' or SOURCE not in data['sources'] or data['parties'].keys() - parties.keys():
         raise ValueError('Country or source changed or records missing; review the registry manually')
     for key, previous in data['parties'].items():
-        if 'flags' in previous:
-            parties[key]['flags'] = previous['flags']
+        current = parties[key]
+        if current['status'] != previous['status'] and 'deregistered_on' in previous:
+            raise ValueError(f'Review the deregistration history before reactivating {key}')
+        if current['name'] in previous.get('former_names', []):
+            raise ValueError(f'Review the restored former name of {key}')
+        parties[key] = {**previous, **current}
     if parties == data['parties']:
         return
     data.update(parties=parties, retrieved_on=datetime.now(timezone.utc).date().isoformat())
