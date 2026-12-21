@@ -2,7 +2,14 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Registered and deregistered political parties",
   "$defs": {
-    "source": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"}
+    "source": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"},
+    "party_id": {
+      "type": "string",
+      "description": "Country, register namespace and the legal entity's registration code, preserved as text.",
+      "pattern": "^[a-z]{2}:reg:[a-zA-Z0-9][a-zA-Z0-9.-]*$",
+      "if": {"pattern": "^ee:"},
+      "then": {"pattern": "^ee:reg:[0-9]{8}$"}
+    }
   },
   "type": "object",
   "additionalProperties": false,
@@ -14,12 +21,7 @@
     "parties": {
       "type": "object",
       "minProperties": 1,
-      "propertyNames": {
-        "description": "Country, register namespace and the legal entity's registration code, preserved as text.",
-        "pattern": "^[a-z]{2}:reg:[a-zA-Z0-9][a-zA-Z0-9.-]*$",
-        "if": {"pattern": "^ee:"},
-        "then": {"pattern": "^ee:reg:[0-9]{8}$"}
-      },
+      "propertyNames": {"$ref": "#/$defs/party_id"},
       "additionalProperties": {
         "type": "object",
         "additionalProperties": false,
@@ -27,7 +29,8 @@
         "dependentRequired": {
           "registered_on": ["registry_source"],
           "deregistered_on": ["registry_source"],
-          "former_names": ["registry_source"]
+          "former_names": ["registry_source"],
+          "merged_into": ["deregistered_on"]
         },
         "if": {"required": ["deregistered_on"]},
         "then": {"properties": {"status": {"const": "deregistered"}}},
@@ -42,7 +45,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["name", "status", "registry_source", "registered_on", "deregistered_on", "former_names"]},
+                "field": {"enum": ["name", "status", "registry_source", "registered_on", "deregistered_on", "former_names", "merged_into"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}
@@ -54,6 +57,18 @@
           "registry_source": {"$ref": "#/$defs/source"},
           "registered_on": {"type": "string", "format": "date", "description": "Registration of the legal entity, not its founding date."},
           "deregistered_on": {"type": "string", "format": "date"},
+          "merged_into": {
+            "type": "object",
+            "description": "Immediate legal successor, not a change of name or political affiliation.",
+            "additionalProperties": false,
+            "required": ["party_id", "kind", "effective_on", "source"],
+            "properties": {
+              "party_id": {"$ref": "#/$defs/party_id"},
+              "kind": {"enum": ["absorption", "new_entity"]},
+              "effective_on": {"type": "string", "format": "date"},
+              "source": {"$ref": "#/$defs/source"}
+            }
+          },
           "former_names": {
             "description": "Former registered names of this same legal entity. Order does not imply effective dates.",
             "type": "array",

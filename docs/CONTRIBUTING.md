@@ -6,6 +6,23 @@ For each Estonian entity, check the eight-digit code against the **Üldinfo** se
 
 Use *Kehtetud nimed* for `former_names`. Preserve spelling and case, separating names at semicolons. Do not copy electoral alliances, abbreviations, campaign labels or the names of separate predecessor entities into this field. Do not assign dates from the order of the names. Omit unverified or unavailable fields. On a directory change, check the entity page before merging; the scheduled importer only updates `name` and `status` and retains reviewed fields.
 
+For `merged_into`, check the successor's registry card with historical entries shown. Match both codes and read the entry that gives the merger legal effect (*konstitutiivne ühinemiskanne* or the new entity's first registration), not the agreement, party vote or deletion date. An official notice explicitly naming the parties and registration date is also evidence. Include the `source` in `sources`. Only link IDs in this snapshot. Neither a shared name nor simultaneous deletion and registration proves succession. An omitted link does not rule out a merger.
+
+Estonian successor cards: select **Registrikaart** and show historical entries. The entry numbers below refer to the **successor**, not the deleted entity.
+
+| Effective date | Predecessor code(s) | Successor code | Entry |
+| --- | --- | --- | --- |
+| 2003-01-27 | 80010691 | 80040344 | 11 |
+| 2006-11-15 | 80039766, 80131035 | 80243584 | 1 |
+| 2007-01-05 | 80168417 | 80053370 | 5 |
+| 2009-10-08 | 80022725 | 80060022 | 13 |
+| 2012-01-12 | 80139628 | 80051885 | 4 |
+| 2012-05-08 | 80057600 | 80052459 | 17 |
+| 2020-12-08 | 80366548, 80557923 | 80589722 | 1 |
+| 2026-09-29 | 80051862 | 80643657 | 9 |
+
+For example, `80010691` was deleted two days after the merger and `80139628` one day after. The [official notice for 80057600](https://www.ametlikudteadaanded.ee/avalik/teadaanne?teate_number=485429) likewise distinguishes registration from publication.
+
 For Estonia, complete the registry dates for new and newly deleted entities before merging a directory update. A party marked *Likvideerimisel* is in liquidation, not yet deleted. Retain the directory status and flag it for follow-up.
 
 If a question remains, add an entry to the party's optional `flags` array. Use `field` to identify a present field or omit it for the whole record. Include a nonblank English `comment`, the date you checked the evidence (`checked_on`, `YYYY-MM-DD`) and an HTTPS `source`. The importer retains flags by ID even if the register changes. A source refresh is not a review of the question.

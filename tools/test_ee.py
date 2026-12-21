@@ -27,6 +27,28 @@ class PartyHistoryTest(unittest.TestCase):
                 for flag in row.get('flags', []):
                     self.assertIn(flag['source'], self.sources)
 
+    def test_mergers(self):
+        for key, row in self.parties.items():
+            if 'merged_into' not in row:
+                continue
+            with self.subTest(party=key):
+                merger = row['merged_into']
+                successor = self.parties[merger['party_id']]
+                self.assertIn(merger['source'], self.sources)
+                self.assertNotEqual(key, merger['party_id'])
+                day = date.fromisoformat(merger['effective_on'])
+                self.assertLessEqual(date.fromisoformat(row['registered_on']), day)
+                self.assertLessEqual(day, date.fromisoformat(row['deregistered_on']))
+                registered = date.fromisoformat(successor['registered_on'])
+                if merger['kind'] == 'new_entity':
+                    self.assertEqual(registered, day)
+                else:
+                    self.assertLess(registered, day)
+                if 'deregistered_on' in successor:
+                    self.assertLess(day, date.fromisoformat(successor['deregistered_on']))
+                if 'merged_into' in successor:
+                    self.assertLess(day, date.fromisoformat(successor['merged_into']['effective_on']))
+
     def test_former_names(self):
         for key, row in self.parties.items():
             names = row.get('former_names', [])

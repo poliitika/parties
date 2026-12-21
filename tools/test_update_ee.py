@@ -34,7 +34,10 @@ class RegistryTest(unittest.TestCase):
                 history = {'registered_on': '1998-05-01', 'former_names': ['First name'],
                            'registry_source': 'https://example.org/correction'}
                 data['parties']['ee:reg:80000001'].update(history, flags=flags)
-                data['parties']['ee:reg:80000002']['deregistered_on'] = '1999-01-01'
+                deleted = data['parties']['ee:reg:80000002']
+                deleted.update(registry_source=update.SOURCE, deregistered_on='1999-01-01', merged_into={
+                    'party_id': 'ee:reg:80000001', 'kind': 'absorption',
+                    'effective_on': '1998-12-31', 'source': 'https://example.org/correction'})
                 data['sources'].append('https://example.org/correction')
                 data['retrieved_on'] = '2000-01-01'
                 original = json.dumps(data)
@@ -56,4 +59,4 @@ class RegistryTest(unittest.TestCase):
                 self.assertEqual(party['flags'], flags)
                 for field, value in history.items():
                     self.assertEqual(party[field], value)
-                self.assertEqual(updated['parties']['ee:reg:80000002']['deregistered_on'], '1999-01-01')
+                self.assertEqual(updated['parties']['ee:reg:80000002'], deleted)

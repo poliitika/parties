@@ -32,7 +32,15 @@
     "https://ariregister.rik.ee/est/company/80139628",
     "https://ariregister.rik.ee/est/company/80140212",
     "https://ariregister.rik.ee/est/company/80057600",
-    "https://ariregister.rik.ee/est/company/80035685"
+    "https://ariregister.rik.ee/est/company/80035685",
+    "https://ariregister.rik.ee/est/company/80040344?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80243584?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80053370?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80060022?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80051885?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80052459?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80589722?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80643657?active_tab=registry_card"
   ],
   "retrieved_on": "2026-12-21",
   "parties": {
@@ -177,7 +185,13 @@
       "status": "deregistered",
       "registry_source": "https://ariregister.rik.ee/est/company/80168417",
       "registered_on": "2002-08-02",
-      "deregistered_on": "2007-01-05"
+      "deregistered_on": "2007-01-05",
+      "merged_into": {
+        "party_id": "ee:reg:80053370",
+        "kind": "absorption",
+        "effective_on": "2007-01-05",
+        "source": "https://ariregister.rik.ee/est/company/80053370?active_tab=registry_card"
+      }
     },
     "ee:reg:80051862": {
       "name": "Eesti Vabaduspartei - Põllumeeste Kogu",
@@ -188,7 +202,13 @@
       "former_names": [
         "Vabaduspartei - Põllumeeste Kogu",
         "Põllumeeste Kogu"
-      ]
+      ],
+      "merged_into": {
+        "party_id": "ee:reg:80643657",
+        "kind": "absorption",
+        "effective_on": "2026-09-29",
+        "source": "https://ariregister.rik.ee/est/company/80643657?active_tab=registry_card"
+      }
     },
     "ee:reg:80366548": {
       "name": "Eesti Vabaerakond",
@@ -198,14 +218,26 @@
       "deregistered_on": "2020-12-08",
       "former_names": [
         "Mittetulundusühing Eesti Vabaerakonna Algatusrühm"
-      ]
+      ],
+      "merged_into": {
+        "party_id": "ee:reg:80589722",
+        "kind": "new_entity",
+        "effective_on": "2020-12-08",
+        "source": "https://ariregister.rik.ee/est/company/80589722?active_tab=registry_card"
+      }
     },
     "ee:reg:80557923": {
       "name": "Elurikkuse Erakond",
       "status": "deregistered",
       "registry_source": "https://ariregister.rik.ee/est/company/80557923",
       "registered_on": "2018-11-21",
-      "deregistered_on": "2020-12-08"
+      "deregistered_on": "2020-12-08",
+      "merged_into": {
+        "party_id": "ee:reg:80589722",
+        "kind": "new_entity",
+        "effective_on": "2020-12-08",
+        "source": "https://ariregister.rik.ee/est/company/80589722?active_tab=registry_card"
+      }
     },
     "ee:reg:80060832": {
       "name": "Erakond Eesti Kristlikud Demokraadid",
@@ -229,7 +261,13 @@
       "status": "deregistered",
       "registry_source": "https://ariregister.rik.ee/est/company/80039766",
       "registered_on": "1998-06-11",
-      "deregistered_on": "2006-11-15"
+      "deregistered_on": "2006-11-15",
+      "merged_into": {
+        "party_id": "ee:reg:80243584",
+        "kind": "new_entity",
+        "effective_on": "2006-11-15",
+        "source": "https://ariregister.rik.ee/est/company/80243584?active_tab=registry_card"
+      }
     },
     "ee:reg:80557886": {
       "name": "Erakond Rahva Tahe",
@@ -247,7 +285,13 @@
       "former_names": [
         "Ühendus Vabariigi Eest - Res Publica",
         "ÜHENDUS RES PUBLICA"
-      ]
+      ],
+      "merged_into": {
+        "party_id": "ee:reg:80243584",
+        "kind": "new_entity",
+        "effective_on": "2006-11-15",
+        "source": "https://ariregister.rik.ee/est/company/80243584?active_tab=registry_card"
+      }
     },
     "ee:reg:80010691": {
       "name": "Erakond Uus Eesti",
@@ -257,7 +301,13 @@
       "deregistered_on": "2003-01-29",
       "former_names": [
         "ARENGUPARTEI"
-      ]
+      ],
+      "merged_into": {
+        "party_id": "ee:reg:80040344",
+        "kind": "absorption",
+        "effective_on": "2003-01-27",
+        "source": "https://ariregister.rik.ee/est/company/80040344?active_tab=registry_card"
+      }
     },
     "ee:reg:80022725": {
       "name": "Konstitutsioonierakond",
@@ -267,7 +317,13 @@
       "deregistered_on": "2009-10-08",
       "former_names": [
         "Eestimaa Ühendatud Rahvapartei"
-      ]
+      ],
+      "merged_into": {
+        "party_id": "ee:reg:80060022",
+        "kind": "absorption",
+        "effective_on": "2009-10-08",
+        "source": "https://ariregister.rik.ee/est/company/80060022?active_tab=registry_card"
+      }
     },
     "ee:reg:80053499": {
       "name": "LIBERTAS EESTI Erakond",
@@ -285,7 +341,13 @@
       "status": "deregistered",
       "registry_source": "https://ariregister.rik.ee/est/company/80139628",
       "registered_on": "2001-02-08",
-      "deregistered_on": "2012-01-13"
+      "deregistered_on": "2012-01-13",
+      "merged_into": {
+        "party_id": "ee:reg:80051885",
+        "kind": "absorption",
+        "effective_on": "2012-01-12",
+        "source": "https://ariregister.rik.ee/est/company/80051885?active_tab=registry_card"
+      }
     },
     "ee:reg:80140212": {
       "name": "Vene Balti Erakond Eestis",
@@ -299,7 +361,13 @@
       "status": "deregistered",
       "registry_source": "https://ariregister.rik.ee/est/company/80057600",
       "registered_on": "1998-11-19",
-      "deregistered_on": "2012-05-08"
+      "deregistered_on": "2012-05-08",
+      "merged_into": {
+        "party_id": "ee:reg:80052459",
+        "kind": "absorption",
+        "effective_on": "2012-05-08",
+        "source": "https://ariregister.rik.ee/est/company/80052459?active_tab=registry_card"
+      }
     },
     "ee:reg:80035685": {
       "name": "VENE ÜHTSUSPARTEI",
