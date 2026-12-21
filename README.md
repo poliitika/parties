@@ -14,6 +14,8 @@ One UTF-8 snapshot per country: `data/<country_code>.json`. Read `parties` as a 
 
 When available, `registry_source` links to the entity record. `registered_on` and `deregistered_on` are dates in the legal register, not founding dates or the duration of a political movement. `former_names` lists names recorded for the **same registration code**. It is not a dated timeline. Never select a ballot label by array position or match a party solely by name. Missing history means unverified here, not that no earlier name or predecessor existed.
 
+The 2026-12-21 Estonian snapshot covers registration dates for all 31 directory entries, 18 deletion dates and 26 former names across 17 entities. Some entities began as associations before becoming parties. `registered` does not mean politically active: an entity in liquidation can still be in the directory's registered section.
+
 ## Updating Estonia
 
 Run `python3 -B -m unittest discover -s tools` and `python3 -I tools/update_ee.py` from the repository root. The importer reads only the party directory, never party membership lists. It stops if an existing ID disappears. An unchanged snapshot retains its original retrieval date.
