@@ -31,9 +31,16 @@ def parse(page):
 def update(page):
     data = json.loads(FILE.read_text(encoding='utf-8'))
     parties = parse(page)
-    if data['country_code'] != 'ee' or SOURCE not in data['sources'] or data['parties'].keys() - parties.keys():
-        raise ValueError('Country or source changed or records missing; review the registry manually')
+    if data['country_code'] != 'ee' or SOURCE not in data['sources']:
+        raise ValueError('Country or source changed; review the registry manually')
     for key, previous in data['parties'].items():
+        if previous.get('historical_only'):
+            if key in parties or previous['status'] != 'deregistered':
+                raise ValueError(f'Review the historical record for {key}')
+            parties[key] = previous
+            continue
+        if key not in parties:
+            raise ValueError(f'Missing directory record: {key}')
         current = parties[key]
         if current['status'] != previous['status'] and 'deregistered_on' in previous:
             raise ValueError(f'Review the deregistration history before reactivating {key}')

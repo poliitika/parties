@@ -35,7 +35,17 @@ class PartyHistoryTest(unittest.TestCase):
                 merger = row['merged_into']
                 successor = self.parties[merger['party_id']]
                 self.assertIn(merger['source'], self.sources)
-                self.assertNotEqual(key, merger['party_id'])
+                seen = {key}
+                target = merger['party_id']
+                while True:
+                    self.assertNotIn(target, seen)
+                    seen.add(target)
+                    if 'merged_into' not in self.parties[target]:
+                        break
+                    target = self.parties[target]['merged_into']['party_id']
+                if 'effective_on' not in merger:
+                    self.assertTrue(any(f.get('field') == 'merged_into' for f in row['flags']))
+                    continue
                 day = date.fromisoformat(merger['effective_on'])
                 self.assertLessEqual(date.fromisoformat(row['registered_on']), day)
                 self.assertLessEqual(day, date.fromisoformat(row['deregistered_on']))
@@ -46,7 +56,7 @@ class PartyHistoryTest(unittest.TestCase):
                     self.assertLess(registered, day)
                 if 'deregistered_on' in successor:
                     self.assertLess(day, date.fromisoformat(successor['deregistered_on']))
-                if 'merged_into' in successor:
+                if 'effective_on' in successor.get('merged_into', {}):
                     self.assertLess(day, date.fromisoformat(successor['merged_into']['effective_on']))
 
     def test_former_names(self):

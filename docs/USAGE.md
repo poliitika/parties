@@ -54,7 +54,7 @@ The published `v0.1.0` pin above provides `name` and `status`. Historical fields
 ```js
 const { parties } = require('./data/ee.json');
 const merger = parties['ee:reg:80039766'].merged_into;
-if (merger) console.log(merger.effective_on, merger.party_id, parties[merger.party_id].name);
+if (merger) console.log(merger.effective_on ?? 'undated', merger.party_id, parties[merger.party_id].name);
 ```
 
 This prints `2006-11-15 ee:reg:80243584 ISAMAA Erakond`. The name is the successor's **snapshot** name, not its name on the merger date. Keep the original party ID when displaying past election results.

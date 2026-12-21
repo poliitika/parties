@@ -40,7 +40,12 @@
     "https://ariregister.rik.ee/est/company/80051885?active_tab=registry_card",
     "https://ariregister.rik.ee/est/company/80052459?active_tab=registry_card",
     "https://ariregister.rik.ee/est/company/80589722?active_tab=registry_card",
-    "https://ariregister.rik.ee/est/company/80643657?active_tab=registry_card"
+    "https://ariregister.rik.ee/est/company/80643657?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80001924",
+    "https://ariregister.rik.ee/est/company/80001924?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80036868",
+    "https://ariregister.rik.ee/est/company/80056463",
+    "https://ariregister.rik.ee/est/company/80056463?active_tab=registry_card"
   ],
   "retrieved_on": "2026-12-21",
   "parties": {
@@ -375,6 +380,65 @@
       "registry_source": "https://ariregister.rik.ee/est/company/80035685",
       "registered_on": "1998-05-06",
       "deregistered_on": "2008-04-10"
+    },
+    "ee:reg:80001924": {
+      "name": "RAHVAERAKOND",
+      "status": "deregistered",
+      "historical_only": true,
+      "registry_source": "https://ariregister.rik.ee/est/company/80001924",
+      "registered_on": "1997-03-12",
+      "deregistered_on": "1999-11-15",
+      "former_names": [
+        "Eesti Talurahva Erakond"
+      ],
+      "merged_into": {
+        "party_id": "ee:reg:80052459",
+        "kind": "absorption",
+        "source": "https://ariregister.rik.ee/est/company/80052459?active_tab=registry_card"
+      },
+      "flags": [
+        {
+          "field": "merged_into",
+          "checked_on": "2026-12-21",
+          "comment": "The predecessor card ties effectiveness to the successor entry on 1999-10-29, but the successor card (entry 2) ties it to deletion on 1999-11-15. Both identify the same parties. The effective date remains unresolved.",
+          "source": "https://ariregister.rik.ee/est/company/80001924?active_tab=registry_card"
+        }
+      ]
+    },
+    "ee:reg:80036868": {
+      "name": "EESTI PENSIONÄRIDE JA PEREDE ERAKOND",
+      "status": "deregistered",
+      "historical_only": true,
+      "registry_source": "https://ariregister.rik.ee/est/company/80036868",
+      "registered_on": "1998-05-28",
+      "deregistered_on": "2000-06-06",
+      "merged_into": {
+        "party_id": "ee:reg:80040344",
+        "kind": "absorption",
+        "source": "https://ariregister.rik.ee/est/company/80040344?active_tab=registry_card",
+        "effective_on": "2000-06-05"
+      }
+    },
+    "ee:reg:80056463": {
+      "name": "EESTI MAALIIT",
+      "status": "deregistered",
+      "historical_only": true,
+      "registry_source": "https://ariregister.rik.ee/est/company/80056463",
+      "registered_on": "1998-11-05",
+      "deregistered_on": "2000-06-09",
+      "merged_into": {
+        "party_id": "ee:reg:80040344",
+        "kind": "absorption",
+        "source": "https://ariregister.rik.ee/est/company/80040344?active_tab=registry_card"
+      },
+      "flags": [
+        {
+          "field": "merged_into",
+          "checked_on": "2026-12-21",
+          "comment": "The deletion entry reports 2000-06-07 and code 80040844, but predecessor entry 2 names 80040344 and the latter card identifies 80056463 in entry 4 dated 2000-06-14, after deletion. The effective date remains unresolved.",
+          "source": "https://ariregister.rik.ee/est/company/80056463?active_tab=registry_card"
+        }
+      ]
     }
   }
 }

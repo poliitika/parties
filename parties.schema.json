@@ -30,7 +30,8 @@
           "registered_on": ["registry_source"],
           "deregistered_on": ["registry_source"],
           "former_names": ["registry_source"],
-          "merged_into": ["deregistered_on"]
+          "merged_into": ["deregistered_on"],
+          "historical_only": ["deregistered_on"]
         },
         "if": {"required": ["deregistered_on"]},
         "then": {"properties": {"status": {"const": "deregistered"}}},
@@ -45,7 +46,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["name", "status", "registry_source", "registered_on", "deregistered_on", "former_names", "merged_into"]},
+                "field": {"enum": ["name", "status", "registry_source", "registered_on", "deregistered_on", "former_names", "merged_into", "historical_only"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}
@@ -54,6 +55,7 @@
           },
           "name": {"type": "string", "pattern": "\\S", "description": "Official name in the register, in the original language."},
           "status": {"enum": ["registered", "deregistered"]},
+          "historical_only": {"const": true, "description": "Verified outside the current party directory from historical register records."},
           "registry_source": {"$ref": "#/$defs/source"},
           "registered_on": {"type": "string", "format": "date", "description": "Registration of the legal entity, not its founding date."},
           "deregistered_on": {"type": "string", "format": "date"},
@@ -61,7 +63,7 @@
             "type": "object",
             "description": "Immediate legal successor, not a change of name or political affiliation.",
             "additionalProperties": false,
-            "required": ["party_id", "kind", "effective_on", "source"],
+            "required": ["party_id", "kind", "source"],
             "properties": {
               "party_id": {"$ref": "#/$defs/party_id"},
               "kind": {"enum": ["absorption", "new_entity"]},

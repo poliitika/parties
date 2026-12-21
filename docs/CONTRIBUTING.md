@@ -2,6 +2,8 @@
 
 Check the legal entity ID in `data/<country_code>.json` against the official register. For Estonia, use the [party directory](https://ariregister.rik.ee/est/political_party), never membership lists. The registration code supplies the ID suffix, the linked organization name supplies `name`, and the directory section determines `status`. A rename does not change the registration code.
 
+A historical party can be absent even from the directory's deleted section. Use `historical_only: true` only for deleted entities independently identified as parties by registry evidence. Use the entity's registered name and deletion status, not a campaign label. The importer retains these records and stops if one reappears. Never use this marker to suppress a missing directory row without review.
+
 For each Estonian entity, check the eight-digit code against the **Üldinfo** section of its HTTPS `registry_source` and include the URL in `sources`. Use *Registreeritud* for `registered_on` and *Kustutatud* for `deregistered_on`. These are register dates, not *Asutatud* (founding), a political decision or the date a ballot label changed. Convert `DD.MM.YYYY` to `YYYY-MM-DD`.
 
 Use *Kehtetud nimed* for `former_names`. Preserve spelling and case, separating names at semicolons. Do not copy electoral alliances, abbreviations, campaign labels or the names of separate predecessor entities into this field. Do not assign dates from the order of the names. Omit unverified or unavailable fields. On a directory change, check the entity page before merging; the scheduled importer only updates `name` and `status` and retains reviewed fields.
@@ -12,6 +14,9 @@ Estonian successor cards: select **Registrikaart** and show historical entries. 
 
 | Effective date | Predecessor code(s) | Successor code | Entry |
 | --- | --- | --- | --- |
+| disputed | 80001924 | 80052459 | 2 |
+| 2000-06-05 | 80036868 | 80040344 | 3 |
+| disputed | 80056463 | 80040344 | 4 |
 | 2003-01-27 | 80010691 | 80040344 | 11 |
 | 2006-11-15 | 80039766, 80131035 | 80243584 | 1 |
 | 2007-01-05 | 80168417 | 80053370 | 5 |
@@ -20,6 +25,8 @@ Estonian successor cards: select **Registrikaart** and show historical entries. 
 | 2012-05-08 | 80057600 | 80052459 | 17 |
 | 2020-12-08 | 80366548, 80557923 | 80589722 | 1 |
 | 2026-09-29 | 80051862 | 80643657 | 9 |
+
+Where the parties are established but their cards contradict one another on timing, omit `effective_on` and add a `merged_into` flag citing the conflicting card. Do not substitute `deregistered_on`.
 
 For example, `80010691` was deleted two days after the merger and `80139628` one day after. The [official notice for 80057600](https://www.ametlikudteadaanded.ee/avalik/teadaanne?teate_number=485429) likewise distinguishes registration from publication.
 

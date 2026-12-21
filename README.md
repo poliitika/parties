@@ -8,13 +8,13 @@ One UTF-8 snapshot per country: `data/<country_code>.json`. Read `parties` as a 
 
 [Data](data/ee.json) · [JSON Schema](parties.schema.json) · [Estonian e-Business Register](https://ariregister.rik.ee/est/political_party)
 
-`ee:reg:80043147` identifies Eesti Reformierakond. Preserve all eight digits of the registration code as text. `registered` and `deregistered` refer to the two sections of the directory on the snapshot date. The directory is not a complete history of every party that has existed in Estonia.
+`ee:reg:80043147` identifies Eesti Reformierakond. Preserve all eight digits of the registration code as text. `registered` and `deregistered` follow the directory sections on the snapshot date, except for records marked `historical_only: true`. These are deleted entities verified from registry cards but absent from the directory. Neither source guarantees complete historical coverage.
 
 ## Registry history
 
 When available, `registry_source` links to the entity record. `registered_on` and `deregistered_on` are dates in the legal register, not founding dates or the duration of a political movement. `former_names` lists names recorded for the **same registration code**. It is not a dated timeline. Never select a ballot label by array position or match a party solely by name. Missing history means unverified here, not that no earlier name or predecessor existed.
 
-The 2026-12-21 Estonian snapshot covers registration dates for all 31 directory entries, 18 deletion dates and 26 former names across 17 entities. Some entities began as associations before becoming parties. `registered` does not mean politically active: an entity in liquidation can still be in the directory's registered section.
+The 2026-12-21 Estonian snapshot covers 31 directory entries and 3 historical predecessors: 34 registration dates, 21 deletion dates and 27 former names across 18 entities. Of 13 successor links, 11 have verified effective dates. The other two carry flags instead of disputed dates. Some entities began as associations before becoming parties. `registered` does not mean politically active: an entity in liquidation can still be in the directory's registered section.
 
 `merged_into` links a deregistered predecessor to its immediate legal successor (`party_id`). `kind` distinguishes an `absorption` into an existing entity from a merger forming a `new_entity`. `effective_on` is the legally effective date, which can differ from `deregistered_on`. `source` links to the evidence. Two predecessors can share a successor and date. Do not replace historical party IDs with successor IDs.
 

@@ -38,12 +38,16 @@ class RegistryTest(unittest.TestCase):
                 deleted.update(registry_source=update.SOURCE, deregistered_on='1999-01-01', merged_into={
                     'party_id': 'ee:reg:80000001', 'kind': 'absorption',
                     'effective_on': '1998-12-31', 'source': 'https://example.org/correction'})
+                historical = dict(deleted, name='Outside the directory', historical_only=True)
+                data['parties']['ee:reg:80000003'] = historical
                 data['sources'].append('https://example.org/correction')
                 data['retrieved_on'] = '2000-01-01'
                 original = json.dumps(data)
                 path.write_text(original)
                 update.update(PAGE)
                 for invalid in [PAGE.replace('A &amp; B', 'First name'),
+                                PAGE.replace('</tbody>', '<tr><td><a href="/est/company/80000003">D</a></td>'
+                                                         '<td>80000003</td></tr></tbody>', 1),
                                 PAGE.replace('80000002', '80000000').replace('80000001', '80000002')
                                     .replace('80000000', '80000001'),
                                 PAGE.replace('80000002', '80000001'),
@@ -60,3 +64,4 @@ class RegistryTest(unittest.TestCase):
                 for field, value in history.items():
                     self.assertEqual(party[field], value)
                 self.assertEqual(updated['parties']['ee:reg:80000002'], deleted)
+                self.assertEqual(updated['parties']['ee:reg:80000003'], historical)
