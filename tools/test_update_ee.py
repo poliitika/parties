@@ -31,7 +31,8 @@ class RegistryTest(unittest.TestCase):
                 self.assertEqual(data['parties']['ee:reg:80000002']['status'], 'deregistered')
                 flags = [{'field': 'name', 'checked_on': '1999-12-01', 'comment': 'Check spelling.',
                           'source': update.SOURCE}]
-                history = {'registered_on': '1998-05-01', 'former_names': ['First name'],
+                former = {'name': 'First name', 'start_date': '1998-05-01', 'end_date': '1998-08-01'}
+                history = {'registered_on': '1998-05-01', 'former_names': [former],
                            'registry_source': 'https://example.org/correction'}
                 data['parties']['ee:reg:80000001'].update(history, flags=flags)
                 deleted = data['parties']['ee:reg:80000002']

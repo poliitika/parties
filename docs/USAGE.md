@@ -59,6 +59,20 @@ if (merger) console.log(merger.effective_on ?? 'undated', merger.party_id, parti
 
 This prints `2006-11-15 ee:reg:80243584 ISAMAA Erakond`. The name is the successor's **snapshot** name, not its name on the merger date. Keep the original party ID when displaying past election results.
 
+### Find a verified former name (Python)
+
+```python
+import json
+from pathlib import Path
+
+parties = json.loads(Path('data/ee.json').read_text(encoding='utf-8'))['parties']
+day = '2011-03-06'
+former = parties['ee:reg:80040344'].get('former_names', [])
+print(next((n['name'] for n in former if 'start_date' in n and n['start_date'] <= day < n['end_date']), None))
+```
+
+This prints `Eestimaa Rahvaliit`. No match means there is no verified **former** name for that date. Do not assume the current name was in use.
+
 ## Upgrades
 
 Check the [version policy](https://github.com/poliitika/.github/blob/main/docs/RELEASES.md) and changed country codes. A release changing only another country needs no update here. To upgrade, review the matching schema and `flags`, change the pin and checksum, then test and deploy. Roll back by restoring both pins.

@@ -45,7 +45,18 @@
     "https://ariregister.rik.ee/est/company/80001924?active_tab=registry_card",
     "https://ariregister.rik.ee/est/company/80036868",
     "https://ariregister.rik.ee/est/company/80056463",
-    "https://ariregister.rik.ee/est/company/80056463?active_tab=registry_card"
+    "https://ariregister.rik.ee/est/company/80056463?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80551335?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80223139?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80608655?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80626222?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80051862?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80366548?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80060832?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80131035?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80010691?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80022725?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80053499?active_tab=registry_card"
   ],
   "retrieved_on": "2026-12-21",
   "parties": {
@@ -64,11 +75,19 @@
     "ee:reg:80589722": {
       "name": "Eesti Rahvusliberaalid - Vabaerakond",
       "status": "registered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80589722",
+      "registry_source": "https://ariregister.rik.ee/est/company/80589722?active_tab=registry_card",
       "registered_on": "2020-12-08",
       "former_names": [
-        "Vabaerakond Aru Pähe",
-        "Eesti Tulevikuerakond"
+        {
+          "name": "Eesti Tulevikuerakond",
+          "start_date": "2020-12-08",
+          "end_date": "2024-06-03"
+        },
+        {
+          "name": "Vabaerakond Aru Pähe",
+          "start_date": "2024-06-03",
+          "end_date": "2026-07-03"
+        }
       ]
     },
     "ee:reg:80043147": {
@@ -80,78 +99,130 @@
     "ee:reg:80060022": {
       "name": "Eesti Vasakliit",
       "status": "registered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80060022",
+      "registry_source": "https://ariregister.rik.ee/est/company/80060022?active_tab=registry_card",
       "registered_on": "1998-12-01",
       "former_names": [
-        "EESTIMAA ÜHENDATUD VASAKPARTEI",
-        "EESTI VASAKPARTEI",
-        "EESTI SOTSIAALDEMOKRAATLIK TÖÖPARTEI"
+        {
+          "name": "EESTI SOTSIAALDEMOKRAATLIK TÖÖPARTEI",
+          "start_date": "1998-12-01",
+          "end_date": "2005-01-31"
+        },
+        {
+          "name": "EESTI VASAKPARTEI",
+          "start_date": "2005-01-31",
+          "end_date": "2008-10-06"
+        },
+        {
+          "name": "EESTIMAA ÜHENDATUD VASAKPARTEI",
+          "start_date": "2008-10-06",
+          "end_date": "2025-06-30"
+        }
       ]
     },
     "ee:reg:80040344": {
       "name": "EKRE - Eesti Konservatiivne Rahvaerakond",
       "status": "registered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80040344",
+      "registry_source": "https://ariregister.rik.ee/est/company/80040344?active_tab=registry_card",
       "registered_on": "1998-06-25",
       "former_names": [
-        "Eesti Konservatiivne Rahvaerakond",
-        "Eestimaa Rahvaliit",
-        "EESTI MAARAHVA ERAKOND"
+        {
+          "name": "EESTI MAARAHVA ERAKOND",
+          "start_date": "1998-06-25",
+          "end_date": "1999-10-12"
+        },
+        {
+          "name": "Eestimaa Rahvaliit",
+          "start_date": "1999-10-12",
+          "end_date": "2012-05-15"
+        },
+        {
+          "name": "Eesti Konservatiivne Rahvaerakond",
+          "start_date": "2012-05-15",
+          "end_date": "2025-05-29"
+        }
       ]
     },
     "ee:reg:80551335": {
       "name": "Erakond Eesti 200",
       "status": "registered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80551335",
+      "registry_source": "https://ariregister.rik.ee/est/company/80551335?active_tab=registry_card",
       "registered_on": "2018-06-08",
       "former_names": [
-        "MTÜ Eesti 200"
+        {
+          "name": "MTÜ Eesti 200",
+          "start_date": "2018-06-08",
+          "end_date": "2018-11-16"
+        }
       ]
     },
     "ee:reg:80223139": {
       "name": "Erakond Eestimaa Rohelised",
       "status": "registered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80223139",
+      "registry_source": "https://ariregister.rik.ee/est/company/80223139?active_tab=registry_card",
       "registered_on": "2005-06-16",
       "former_names": [
-        "Mittetulundusühing Rohelise erakonna algatusgrupp"
+        {
+          "name": "Mittetulundusühing Rohelise erakonna algatusgrupp",
+          "start_date": "2005-06-16",
+          "end_date": "2006-12-06"
+        }
       ]
     },
     "ee:reg:80608655": {
       "name": "Erakond Parempoolsed",
       "status": "registered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80608655",
+      "registry_source": "https://ariregister.rik.ee/est/company/80608655?active_tab=registry_card",
       "registered_on": "2022-03-15",
       "former_names": [
-        "Mittetulundusühing Parempoolsed"
+        {
+          "name": "Mittetulundusühing Parempoolsed",
+          "start_date": "2022-03-15",
+          "end_date": "2022-10-06"
+        }
       ]
     },
     "ee:reg:80243584": {
       "name": "ISAMAA Erakond",
       "status": "registered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80243584",
+      "registry_source": "https://ariregister.rik.ee/est/company/80243584?active_tab=registry_card",
       "registered_on": "2006-11-15",
       "former_names": [
-        "Erakond Isamaa ja Res Publica Liit"
+        {
+          "name": "Erakond Isamaa ja Res Publica Liit",
+          "start_date": "2006-11-15",
+          "end_date": "2018-07-26"
+        }
       ]
     },
     "ee:reg:80626222": {
       "name": "KOOS Erakond",
       "status": "registered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80626222",
+      "registry_source": "https://ariregister.rik.ee/est/company/80626222?active_tab=registry_card",
       "registered_on": "2023-05-08",
       "former_names": [
-        "KOOS organisatsioon osutab suveräänsusele"
+        {
+          "name": "KOOS organisatsioon osutab suveräänsusele",
+          "start_date": "2023-05-08",
+          "end_date": "2026-05-19"
+        }
       ]
     },
     "ee:reg:80052459": {
       "name": "Sotsiaaldemokraatlik Erakond",
       "status": "registered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80052459",
+      "registry_source": "https://ariregister.rik.ee/est/company/80052459?active_tab=registry_card",
       "registered_on": "1998-10-15",
       "former_names": [
-        "RAHVAERAKOND MÕÕDUKAD",
-        "Erakond Mõõdukad"
+        {
+          "name": "Erakond Mõõdukad",
+          "start_date": "1998-10-15",
+          "end_date": "2000-03-23"
+        },
+        {
+          "name": "RAHVAERAKOND MÕÕDUKAD",
+          "start_date": "2000-03-23",
+          "end_date": "2004-03-11"
+        }
       ]
     },
     "ee:reg:80374223": {
@@ -171,11 +242,15 @@
     "ee:reg:80051885": {
       "name": "Eesti Iseseisvuspartei",
       "status": "deregistered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80051885",
+      "registry_source": "https://ariregister.rik.ee/est/company/80051885?active_tab=registry_card",
       "registered_on": "1998-11-02",
       "deregistered_on": "2022-10-30",
       "former_names": [
-        "Tuleviku Eesti Erakond"
+        {
+          "name": "Tuleviku Eesti Erakond",
+          "start_date": "1998-11-02",
+          "end_date": "1999-11-30"
+        }
       ]
     },
     "ee:reg:80053772": {
@@ -201,12 +276,20 @@
     "ee:reg:80051862": {
       "name": "Eesti Vabaduspartei - Põllumeeste Kogu",
       "status": "deregistered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80051862",
+      "registry_source": "https://ariregister.rik.ee/est/company/80051862?active_tab=registry_card",
       "registered_on": "1998-11-03",
       "deregistered_on": "2026-09-29",
       "former_names": [
-        "Vabaduspartei - Põllumeeste Kogu",
-        "Põllumeeste Kogu"
+        {
+          "name": "Põllumeeste Kogu",
+          "start_date": "1998-11-03",
+          "end_date": "2011-07-06"
+        },
+        {
+          "name": "Vabaduspartei - Põllumeeste Kogu",
+          "start_date": "2011-07-06",
+          "end_date": "2011-08-05"
+        }
       ],
       "merged_into": {
         "party_id": "ee:reg:80643657",
@@ -218,11 +301,15 @@
     "ee:reg:80366548": {
       "name": "Eesti Vabaerakond",
       "status": "deregistered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80366548",
+      "registry_source": "https://ariregister.rik.ee/est/company/80366548?active_tab=registry_card",
       "registered_on": "2014-02-04",
       "deregistered_on": "2020-12-08",
       "former_names": [
-        "Mittetulundusühing Eesti Vabaerakonna Algatusrühm"
+        {
+          "name": "Mittetulundusühing Eesti Vabaerakonna Algatusrühm",
+          "start_date": "2014-02-04",
+          "end_date": "2014-10-07"
+        }
       ],
       "merged_into": {
         "party_id": "ee:reg:80589722",
@@ -247,11 +334,15 @@
     "ee:reg:80060832": {
       "name": "Erakond Eesti Kristlikud Demokraadid",
       "status": "deregistered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80060832",
+      "registry_source": "https://ariregister.rik.ee/est/company/80060832?active_tab=registry_card",
       "registered_on": "1998-12-17",
       "deregistered_on": "2017-04-12",
       "former_names": [
-        "Eesti Kristlik Rahvapartei"
+        {
+          "name": "Eesti Kristlik Rahvapartei",
+          "start_date": "1998-12-17",
+          "end_date": "2006-03-28"
+        }
       ]
     },
     "ee:reg:80154680": {
@@ -284,12 +375,20 @@
     "ee:reg:80131035": {
       "name": "erakond Res Publica",
       "status": "deregistered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80131035",
+      "registry_source": "https://ariregister.rik.ee/est/company/80131035?active_tab=registry_card",
       "registered_on": "2000-06-30",
       "deregistered_on": "2006-11-15",
       "former_names": [
-        "Ühendus Vabariigi Eest - Res Publica",
-        "ÜHENDUS RES PUBLICA"
+        {
+          "name": "ÜHENDUS RES PUBLICA",
+          "start_date": "2000-06-30",
+          "end_date": "2002-01-08"
+        },
+        {
+          "name": "Ühendus Vabariigi Eest - Res Publica",
+          "start_date": "2002-01-08",
+          "end_date": "2005-08-11"
+        }
       ],
       "merged_into": {
         "party_id": "ee:reg:80243584",
@@ -301,11 +400,15 @@
     "ee:reg:80010691": {
       "name": "Erakond Uus Eesti",
       "status": "deregistered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80010691",
+      "registry_source": "https://ariregister.rik.ee/est/company/80010691?active_tab=registry_card",
       "registered_on": "1997-06-18",
       "deregistered_on": "2003-01-29",
       "former_names": [
-        "ARENGUPARTEI"
+        {
+          "name": "ARENGUPARTEI",
+          "start_date": "1997-06-18",
+          "end_date": "2001-05-17"
+        }
       ],
       "merged_into": {
         "party_id": "ee:reg:80040344",
@@ -317,11 +420,15 @@
     "ee:reg:80022725": {
       "name": "Konstitutsioonierakond",
       "status": "deregistered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80022725",
+      "registry_source": "https://ariregister.rik.ee/est/company/80022725?active_tab=registry_card",
       "registered_on": "1997-12-22",
       "deregistered_on": "2009-10-08",
       "former_names": [
-        "Eestimaa Ühendatud Rahvapartei"
+        {
+          "name": "Eestimaa Ühendatud Rahvapartei",
+          "start_date": "1997-12-22",
+          "end_date": "2006-03-27"
+        }
       ],
       "merged_into": {
         "party_id": "ee:reg:80060022",
@@ -333,12 +440,20 @@
     "ee:reg:80053499": {
       "name": "LIBERTAS EESTI Erakond",
       "status": "deregistered",
-      "registry_source": "https://ariregister.rik.ee/est/company/80053499",
+      "registry_source": "https://ariregister.rik.ee/est/company/80053499?active_tab=registry_card",
       "registered_on": "1998-10-28",
       "deregistered_on": "2016-03-01",
       "former_names": [
-        "Demokraadid - Eesti Demokraatlik Partei",
-        "Eesti Sinine Erakond"
+        {
+          "name": "Eesti Sinine Erakond",
+          "start_date": "1998-10-28",
+          "end_date": "2001-02-01"
+        },
+        {
+          "name": "Demokraadid - Eesti Demokraatlik Partei",
+          "start_date": "2001-02-01",
+          "end_date": "2009-03-02"
+        }
       ]
     },
     "ee:reg:80139628": {
@@ -385,11 +500,13 @@
       "name": "RAHVAERAKOND",
       "status": "deregistered",
       "historical_only": true,
-      "registry_source": "https://ariregister.rik.ee/est/company/80001924",
+      "registry_source": "https://ariregister.rik.ee/est/company/80001924?active_tab=registry_card",
       "registered_on": "1997-03-12",
       "deregistered_on": "1999-11-15",
       "former_names": [
-        "Eesti Talurahva Erakond"
+        {
+          "name": "Eesti Talurahva Erakond"
+        }
       ],
       "merged_into": {
         "party_id": "ee:reg:80052459",
@@ -401,6 +518,12 @@
           "field": "merged_into",
           "checked_on": "2026-12-21",
           "comment": "The predecessor card ties effectiveness to the successor entry on 1999-10-29, but the successor card (entry 2) ties it to deletion on 1999-11-15. Both identify the same parties. The effective date remains unresolved.",
+          "source": "https://ariregister.rik.ee/est/company/80001924?active_tab=registry_card"
+        },
+        {
+          "field": "former_names",
+          "checked_on": "2026-12-21",
+          "comment": "Card 2 records RAHVAERAKOND from 1998-06-11, but card 1 marks the former name invalid only at entry 3 on 2001-01-16, after deletion. The two cards do not establish a consistent change date.",
           "source": "https://ariregister.rik.ee/est/company/80001924?active_tab=registry_card"
         }
       ]

@@ -17,7 +17,8 @@ class PartyHistoryTest(unittest.TestCase):
         self.assertEqual(len(self.sources), len(set(self.sources)))
         for key, row in self.parties.items():
             with self.subTest(party=key):
-                self.assertEqual(row['registry_source'], 'https://ariregister.rik.ee/est/company/' + key.split(':')[-1])
+                url = 'https://ariregister.rik.ee/est/company/' + key.split(':')[-1]
+                self.assertIn(row['registry_source'], (url, url + '?active_tab=registry_card'))
                 self.assertIn(row['registry_source'], self.sources)
                 self.assertEqual(row['status'] == 'deregistered', 'deregistered_on' in row)
                 start = date.fromisoformat(row['registered_on'])
@@ -61,8 +62,17 @@ class PartyHistoryTest(unittest.TestCase):
 
     def test_former_names(self):
         for key, row in self.parties.items():
-            names = row.get('former_names', [])
-            self.assertNotIn(row['name'], names, key)
-            self.assertEqual(len(names), len(set(names)), key)
-        self.assertIn('Eestimaa Rahvaliit', self.parties['ee:reg:80040344']['former_names'])
-        self.assertNotIn('Erakond Isamaaliit', self.parties['ee:reg:80243584']['former_names'])
+            start = row['registered_on']
+            for previous in row.get('former_names', []):
+                self.assertNotEqual(row['name'], previous['name'], key)
+                if 'start_date' not in previous:
+                    self.assertTrue(any(f.get('field') == 'former_names' for f in row['flags']))
+                    continue
+                self.assertEqual(previous['start_date'], start, key)
+                self.assertLess(start, previous['end_date'], key)
+                start = previous['end_date']
+                self.assertLessEqual(start, row.get('deregistered_on', self.retrieved.isoformat()), key)
+        self.assertIn({'name': 'Eestimaa Rahvaliit', 'start_date': '1999-10-12', 'end_date': '2012-05-15'},
+                      self.parties['ee:reg:80040344']['former_names'])
+        self.assertEqual([x['name'] for x in self.parties['ee:reg:80243584']['former_names']],
+                         ['Erakond Isamaa ja Res Publica Liit'])

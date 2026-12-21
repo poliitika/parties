@@ -44,7 +44,7 @@ def update(page):
         current = parties[key]
         if current['status'] != previous['status'] and 'deregistered_on' in previous:
             raise ValueError(f'Review the deregistration history before reactivating {key}')
-        if current['name'] in previous.get('former_names', []):
+        if any(current['name'] == old['name'] for old in previous.get('former_names', [])):
             raise ValueError(f'Review the restored former name of {key}')
         parties[key] = {**previous, **current}
     if parties == data['parties']:

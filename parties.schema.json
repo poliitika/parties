@@ -72,11 +72,21 @@
             }
           },
           "former_names": {
-            "description": "Former registered names of this same legal entity. Order does not imply effective dates.",
+            "description": "Former names of this legal entity. Dates, when verified, run from registration of the name up to but excluding its replacement.",
             "type": "array",
             "minItems": 1,
             "uniqueItems": true,
-            "items": {"type": "string", "pattern": "\\S"}
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["name"],
+              "dependentRequired": {"start_date": ["end_date"], "end_date": ["start_date"]},
+              "properties": {
+                "name": {"type": "string", "pattern": "\\S"},
+                "start_date": {"type": "string", "format": "date"},
+                "end_date": {"type": "string", "format": "date"}
+              }
+            }
           }
         }
       }
