@@ -50,6 +50,23 @@ A 12 March 1934 order prohibited privately organized political meetings and proc
 
 In **Üldinfo**, the e-Business Register gives 12 April 1992 as the founding date and 3 November 1998 as the registration date of entity `80051862`, formerly named *Põllumeeste Kogu*. The shared name and the prewar political and electoral record leave legal succession unverified. Keep the prewar results under `results.other_lists` in `elections` and use `ee:reg:80051862` only for the registered entity. [Estonian e-Business Register, 80051862](https://ariregister.rik.ee/est/company/80051862?active_tab=registry_card)
 
+## Eesti Tööerakond
+
+The provisional committee called the first congress in Tallinn for 30 September 1917. A 1919 notice describes the 17-page publication *Eesti Tööerakonna eeskava, juhtmõtted ja põhjuskiri* and says the congress adopted the documents on 30 September–2 October 1917, as dated in the notice. The full booklet remains unverified. Sources checked 22 December 2026. [Tallinna Teataja, 14 September 1917, p. 3](https://dea.digar.ee/?a=d&d=tallinnateataja19170914.2.54) · [Päevaleht, 4 October 1917, p. 3](https://dea.digar.ee/?a=d&d=paevalehtew19171004.2.14) · [Maaliit, 4 April 1919, p. 2](https://dea.digar.ee/?a=is&oid=maaliit19190404&type=staticpdf#page=2)
+
+The national congress that opened on 8 April 1922 considered charter provisions. The National Archives gives 22 February–7 March 1923 as the date range of an Interior Ministry file on Tööerakond and 7 May 1930 as the file date for Pärnu branch registration. The national party's registration date and number remain unverified. [Postimees, 10 April 1922, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19220410&type=staticpdf#page=3) · [National Archives, ERA.14.18.407](https://ais.ra.ee/et/description-unit/view?id=110701984174) · [National Archives, ERA.3647.1.152](https://ais.ra.ee/et/description-unit/view?id=110701960260)
+
+On 7 May 1925, the II Riigikogu recorded the union of the Tööerakond and Rahvuslik-Vabameelne Partei parliamentary groups. The official electoral comparison gives the national list label *Tööerakond* in all four elections. Preserve that label in `results.other_lists`. Changes in parliamentary group composition and in the legal organization require separate evidence. [II Riigikogu, sitting 225, item 3(1), PDF p. 1](https://www.digar.ee/arhiiv/et/download/115481#page=1) · [1929 election report, comparison, p. 11](https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/13)
+
+| Riigikogu election | Votes | Seats | Official return |
+| --- | ---: | ---: | --- |
+| 1920 | 99,030 | 22 | [1923 report, table 5, p. 70, columns I](https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59) · [1926 report, comparison, p. 10](https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/12) |
+| 1923 | 51,674 | 12 | [1923 report, 25 May allocation, pp. 74–75](https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/62) |
+| 1926 | 64,648 | 13 | [1926 report, allocation, p. 20](https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/19) |
+| 1929 | 51,527 | 10 | [1929 report, allocation, p. 22](https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/21) |
+
+On 17 January 1932, the Tööerakond congress supported union and entrusted its central committee with the next steps. What happened to Eesti Tööerakond as a legal entity remains unverified. See [Rahvuslik Keskerakond](#rahvuslik-keskerakond) for the 29 January parliamentary announcement and the 30 March registration of the new party. [Postimees, 19 January 1932, p. 3](https://dea.digar.ee/?a=d&d=postimeesew19320119.2.24)
+
 ## Rahvuslik Keskerakond
 
 The Eesti Rahvaerakond and Kristlik Rahvaerakond parliamentary groups announced their merger on 29 October 1931. On 29 January 1932, the united group and Eesti Tööerakond announced a single parliamentary group under the Rahvuslik Keskerakond name. The property owners' group joined on 5 February. Its organization subsequently approved a joint election campaign. The parliamentary announcements date changes in parliamentary groups. [IV Riigikogu, sitting 176, item 2](https://www.digar.ee/arhiiv/et/download/116130#page=1) · [Sitting 216, item 4](https://www.digar.ee/arhiiv/et/download/116172#page=1) · [Sitting 218, item 3](https://www.digar.ee/arhiiv/et/download/116174#page=1) · [Postimees, 19 February 1932, p. 1](https://dea.digar.ee/?a=d&d=postimeesew19320219.2.13)
