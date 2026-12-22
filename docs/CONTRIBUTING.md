@@ -54,6 +54,14 @@ The Eesti Rahvaerakond and Kristlik Rahvaerakond parliamentary groups announced 
 
 The ministry's certification in the printed charter records entry of Rahvuslik Keskerakond in the register of associations on 30 March 1932 under no. 3345. The first national party conference opened on 22 April. The 21–23 May election returns give the joint group 110,662 votes and 23 seats. Use the contemporary electoral label in `results.other_lists`. The historical registration number has no verified link to a modern registry ID. The exact date of a formal merger congress and the legal fate of each constituent organization remain unverified. [Charter certification, PDF p. 8](https://www.digar.ee/arhiiv/et/download/111780#page=8) · [National Archives, ERA.14.18.290](https://ais.ra.ee/et/description-unit/view?id=110701983339) · [Päevaleht, 23 April 1932, p. 3](https://dea.digar.ee/?a=d&d=paevalehtew19320423.2.14) · [1932 report, table 4, p. 51](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/41)
 
+## Eesti Sotsialistlik Tööliste Partei
+
+At congresses in Tallinn on 9–10 April 1925, Eesti Sotsiaaldemokraatlik Tööliste Partei and Iseseisev Sotsialistlik Tööliste Partei agreed to unite as Eesti Sotsialistlik Tööliste Partei. The National Archives catalogues the resulting party's programme, charter and registration papers under 1925. The legal registration date and the legal fate of the constituent organizations remain unverified. [Kaja, 11 April 1925, PDF p. 3](https://dea.digar.ee/?a=is&oid=kaja19250411-1&type=staticpdf#page=3) · [Ühendus, 18 April 1925, p. 1](https://dea.digar.ee/?a=is&oid=uhendus19250418&type=staticpdf#page=1) · [National Archives, ERA.87.1.3](https://ais.ra.ee/et/description-unit/view?id=110704509374)
+
+On 4 June 1925, the two parliamentary groups announced their union as the *Eesti sotsialistliku tööliste partei Riigikogu rühm*. Their notice cites resolutions passed at group meetings in May. [II Riigikogu, sitting 236, item 2, p. 903 (PDF p. 2)](https://www.digar.ee/arhiiv/et/download/115492#page=2)
+
+The official report for the 15–17 May 1926 election lists *Eesti sotsialistlik tööliste partei* with 119,914 votes and 24 seats. It lists *Eesti tööliste partei* separately. Keep the report's label in `results.other_lists`. [1926 election report, p. 20](https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/19)
+
 ## Licensing
 
 By contributing, you agree to license your original work under [MITNC-1.0](../LICENSE). For third-party material, verify redistribution rights, cite the source and preserve its license and required notices.
