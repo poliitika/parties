@@ -48,6 +48,12 @@ A 12 March 1934 order prohibited privately organized political meetings and proc
 
 In **Üldinfo**, the e-Business Register gives 12 April 1992 as the founding date and 3 November 1998 as the registration date of entity `80051862`, formerly named *Põllumeeste Kogu*. The shared name and the prewar political and electoral record leave legal succession unverified. Keep the prewar results under `results.other_lists` in `elections` and use `ee:reg:80051862` only for the registered entity. [Estonian e-Business Register, 80051862](https://ariregister.rik.ee/est/company/80051862?active_tab=registry_card)
 
+## Rahvuslik Keskerakond
+
+The Eesti Rahvaerakond and Kristlik Rahvaerakond parliamentary groups announced their merger on 29 October 1931. On 29 January 1932, the united group and Eesti Tööerakond announced a single parliamentary group under the Rahvuslik Keskerakond name. The property owners' group joined on 5 February. Its organization subsequently approved a joint election campaign. The parliamentary announcements date changes in parliamentary groups. [IV Riigikogu, sitting 176, item 2](https://www.digar.ee/arhiiv/et/download/116130#page=1) · [Sitting 216, item 4](https://www.digar.ee/arhiiv/et/download/116172#page=1) · [Sitting 218, item 3](https://www.digar.ee/arhiiv/et/download/116174#page=1) · [Postimees, 19 February 1932, p. 1](https://dea.digar.ee/?a=d&d=postimeesew19320219.2.13)
+
+The ministry's certification in the printed charter records entry of Rahvuslik Keskerakond in the register of associations on 30 March 1932 under no. 3345. The first national party conference opened on 22 April. The 21–23 May election returns give the joint group 110,662 votes and 23 seats. Use the contemporary electoral label in `results.other_lists`. The historical registration number has no verified link to a modern registry ID. The exact date of a formal merger congress and the legal fate of each constituent organization remain unverified. [Charter certification, PDF p. 8](https://www.digar.ee/arhiiv/et/download/111780#page=8) · [National Archives, ERA.14.18.290](https://ais.ra.ee/et/description-unit/view?id=110701983339) · [Päevaleht, 23 April 1932, p. 3](https://dea.digar.ee/?a=d&d=paevalehtew19320423.2.14) · [1932 report, table 4, p. 51](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/41)
+
 ## Licensing
 
 By contributing, you agree to license your original work under [MITNC-1.0](../LICENSE). For third-party material, verify redistribution rights, cite the source and preserve its license and required notices.
