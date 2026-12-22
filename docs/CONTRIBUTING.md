@@ -35,3 +35,7 @@ For Estonia, complete the registry dates for new and newly deleted entities befo
 If a question remains, add an entry to the party's optional `flags` array. Use `field` to identify a present field or omit it for the whole record. Include a nonblank English `comment`, the date you checked the evidence (`checked_on`, `YYYY-MM-DD`) and an HTTPS `source`. The importer retains flags by ID even if the register changes. A source refresh is not a review of the question.
 
 Open an issue with the ID and evidence, or commit a fix on a branch and open a pull request. Cite the source and check date. If the importer misreads the register, fix it and add a test rather than relying on a manual edit that will be overwritten. Run `python3 -B -m unittest discover -s tools`. Remove a flag only when resolved and omit an empty `flags` array. Keep other flags and the original snapshot date for note-only changes.
+
+## Licensing
+
+By contributing, you agree to license your original work under [MITNC-1.0](../LICENSE). For third-party material, verify redistribution rights, cite the source and preserve its license and required notices.

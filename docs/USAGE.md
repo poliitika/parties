@@ -20,7 +20,7 @@ chmod 644 "$tmp"
 mv "$tmp" data/ee.json
 ```
 
-Ship the verified file with the application. Read it locally from the app root:
+Check the terms of the pinned version before redistribution. Ship the verified file and its required license and attribution notices with the application. Read it locally from the app root:
 
 ### PHP 7.3+
 
