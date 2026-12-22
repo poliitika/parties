@@ -18,6 +18,8 @@ The 2026-12-21 Estonian snapshot covers 31 directory entries and 3 historical pr
 
 `merged_into` links a deregistered predecessor to its immediate legal successor (`party_id`). `kind` distinguishes an `absorption` into an existing entity from a merger forming a `new_entity`. `effective_on` is the legally effective date, which can differ from `deregistered_on`. `source` links to the evidence. Two predecessors can share a successor and date. Do not replace historical party IDs with successor IDs.
 
+[Prewar history of Põllumeeste kogud](docs/CONTRIBUTING.md#põllumeeste-kogud)
+
 ## Updating Estonia
 
 Run `python3 -B -m unittest discover -s tools` and `python3 -I tools/update_ee.py` from the repository root. The importer reads only the party directory, never party membership lists. It stops if an existing ID disappears. An unchanged snapshot retains its original retrieval date.
