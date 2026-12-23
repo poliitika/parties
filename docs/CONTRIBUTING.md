@@ -363,6 +363,34 @@ The gazette assigns the single mandate to Tartumaa. The list received votes in e
 
 The National Archives catalogues association records dated 8 February 1921–18 July 1932. *Postimees* reported the Tallinn branch's registration in an account of a charter dispute. The original national register entry, a distinct parliamentary group and legal succession remain unverified. [Association file ERA.14.11.234](https://ais.ra.ee/et/description-unit/view?id=110701982153) · [*Postimees*, 8 November 1922, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19221108&type=staticpdf#page=2)
 
+## 1919 Constituent Assembly election
+
+Sources checked 23 December 2026. The Constituent Assembly election took place on 5–7 April 1919, before the first Riigikogu election. The table follows the original labels and one-based `results.other_lists` order for `ee:election:assembly:1919`. The April column gives the 19 and 23 April published returns. The May column gives the reviewed totals reported to the Assembly on 21 May and printed in *Postimees* on 22 May. [Pinned election snapshot](https://github.com/poliitika/elections/blob/723190acf9ed046cb9cfd867d215543ceec918b1/data/ee.json) · [*Revaler Zeitung*, 19 April 1919, scan p. 2](https://dea.digar.ee/?a=is&oid=revalerzeitungpaevaleht19190419&type=staticpdf#page=2) · [*Maaliit*, 23 April 1919, scan p. 3](https://dea.digar.ee/?a=is&oid=maaliit19190423&type=staticpdf#page=3) · [*Asutawa Kogu protokollid*, I session, no. 14, 21 May 1919, cols. 491–492](https://www.digar.ee/viewer/et/nlib-digar:9946/22885/page/4) · [*Postimees*, 22 May 1919, p. 1](https://dea.digar.ee/?a=d&d=postimeesew19190522.2.2)
+
+| Row | Snapshot label | April votes | Reviewed May votes | Seats |
+| ---: | --- | ---: | ---: | ---: |
+| 1 | Hiiu saare elanikkude partei | 1,090 | 1,095 | 0 |
+| 2 | Eesti Sotsialdemokratline Tööliste Partei | 152,341 | 152,436 | 41 |
+| 3 | Eesti Tööerakond | 114,879 | 115,039 | 30 |
+| 4 | Saksa Erakond Eestimaal | 11,462 | 11,477 | 3 |
+| 5 | Eesti Maarahwa Liit | 29,989 | 30,043 | 8 |
+| 6 | Kristlik Rahwaerakond | 20,139 | 20,179 | 5 |
+| 7 | Eesti Rahwaerakond | 94,892 | 95,343 | 25 |
+| 8 | Eesti Sotsialistide Rewolutsionäride Partei | 26,536 | 26,555 | 7 |
+| 9 | Wene Kodanikkude Kogu | 5,765 | 5,807 | 1 |
+| 10 | Üle Eestimaaline Meremeeste Liit | 795 | 798 | 0 |
+| | **Total** | **457,888** | **458,772** | **120** |
+
+The reviewed May list total is 884 votes higher than April. Both stages show the same allocation of 120 seats. The 30 April *Riigi Teataja* issue prints the Valimiste Peakomitee’s 23 April notice and a correction giving Eesti Rahwaerakond 25 seats in place of the printed 31. The comparisons in the reports on the 1926 and 1929 Riigikogu elections give a separate total of 457,906 votes. They combine the two April zero-seat returns into 1,885 votes and put Kristlik Rahwaerakond at 20,157, 18 above April and 22 below May. The other seven separate entries match April. [*Riigi Teataja*, 30 April 1919, nos. 28–29, p. 229](https://dea.digar.ee/?a=is&oid=AKriigiteataja19190430&type=staticpdf#page=13) · [Correction, p. 231](https://dea.digar.ee/?a=is&oid=AKriigiteataja19190430&type=staticpdf#page=15) · [*III Riigikogu valimised*, comparative table, scan p. 12](https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/12) · [*IV Riigikogu valimised*, comparative table, scan p. 13](https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/13)
+
+The May report gives 462,567 participants. The sum of the 458,772 listed votes and 3,399 reported invalid ballots falls 396 short of that participant count. The difference remains unresolved. [*Asutawa Kogu protokollid*, no. 14, 21 May 1919, cols. 491–492](https://www.digar.ee/viewer/et/nlib-digar:9946/22885/page/4) · [Continuation, cols. 493–494](https://www.digar.ee/viewer/et/nlib-digar:9946/22885/page/5) · [*Rajalane*, 24 May 1919, scan p. 1](https://dea.digar.ee/?a=is&oid=rajalane19190524&type=staticpdf#page=1)
+
+- **Hiiu saare elanikkude partei.** The Valimiste Peakomitee finding aid identifies an electoral file under this party label. The file dates describe the record. Founding, registration and later continuity remain unverified. [ERA.15.1.11, 2–6 March 1919](https://ais.ra.ee/et/description-unit/view?id=110100546692)
+- **Eesti Sotsialdemokratline Tööliste Partei.** The March congress report and electoral file document activity under the party’s own name. This return predates the 1925 union discussed under Eesti Sotsialistlik Tööliste Partei. [*Päevaleht*, 4 March 1919, congress report](https://dea.digar.ee/?a=d&d=paevalehtew19190304.2.3) · [ERA.15.1.8, 6–10 March 1919](https://ais.ra.ee/et/description-unit/view?id=110100546673)
+- **Eesti Tööerakond.** A 1917 congress announcement and the committee's February–March 1919 electoral file document party activity before the election. The catalogue dates describe the electoral file. [*Tallinna Teataja*, 14 September 1917, scan p. 3](https://dea.digar.ee/?a=d&d=tallinnateataja19170914.2.54) · [ERA.15.1.10, 27 February–9 March 1919](https://ais.ra.ee/et/description-unit/view?id=110100546688)
+- **Eesti Sotsialistide Rewolutsionäride Partei.** The electoral and central committee files document activity under the party name in 1919. A September gazette notice also names its central committee. Legal succession to later socialist lists remains unverified. [ERA.15.1.9, 5–9 March 1919](https://ais.ra.ee/et/description-unit/view?id=110100546680) · [ERAF.395.1.36, 1919](https://ais.ra.ee/et/description-unit/view?id=110704487015) · [*Riigi Teataja*, 27 September 1919, no. 69, p. 547](https://dea.digar.ee/?a=d&d=AKriigiteataja19190927.2.8)
+- **Üle Eestimaaline Meremeeste Liit.** March and April press describe preparations for a seafarers’ congress. The Ministry of the Interior finding aid lists an association file under the union name. Its July 1919 opening date describes the file. The date and terms of registration and any legal continuity remain unverified. [*Tallinna Teataja*, 27 March 1919, congress report](https://dea.digar.ee/?a=d&d=tallinnateataja19190327.2.70) · [*Saarte Kaja*, 3 April 1919, scan p. 4](https://dea.digar.ee/?a=d&d=saartekaja19190403.1.4) · [ERA.14.4.691, 15 July 1919–27 March 1940](https://ais.ra.ee/et/description-unit/view?id=110701112289)
+
 ## Additional zero-seat returns in 1920 and 1923
 
 Rows are one-based positions in `results.other_lists` for the election year. A dash identifies a return by row alone. Only districts with positive votes are shown. [Pinned election snapshot](https://github.com/poliitika/elections/blob/723190acf9ed046cb9cfd867d215543ceec918b1/data/ee.json)
