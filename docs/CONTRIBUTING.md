@@ -363,6 +363,29 @@ The gazette assigns the single mandate to Tartumaa. The list received votes in e
 
 The National Archives catalogues association records dated 8 February 1921–18 July 1932. *Postimees* reported the Tallinn branch's registration in an account of a charter dispute. The original national register entry, a distinct parliamentary group and legal succession remain unverified. [Association file ERA.14.11.234](https://ais.ra.ee/et/description-unit/view?id=110701982153) · [*Postimees*, 8 November 1922, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19221108&type=staticpdf#page=2)
 
+## Additional zero-seat returns in 1920 and 1923
+
+Rows are one-based positions in `results.other_lists` for the election year. A dash identifies a return by row alone. Only districts with positive votes are shown. [Pinned election snapshot](https://github.com/poliitika/elections/blob/723190acf9ed046cb9cfd867d215543ceec918b1/data/ee.json)
+
+| Election | Row | Snapshot label | Votes | Seats | District votes |
+| --- | ---: | --- | ---: | ---: | --- |
+| 1920 | 12 | — | 1,344 | 0 | Tartumaa 1,344 |
+| 1920 | 13 | — | 614 | 0 | Tallinn 614 |
+| 1920 | 14 | — | 221 | 0 | Tallinn 95, Harjumaa 126 |
+| 1920 | 15 | Juudi vähemusrahv. | 211 | 0 | Tartumaa 211 |
+| 1920 | 16 | Juudi rahv. vähem. | 184 | 0 | Tallinn 184 |
+| 1920 | 17 | Kristlik rühm | 168 | 0 | Virumaa 168 |
+| 1920 | 18 | — | 48 | 0 | Tartumaa 48 |
+| 1923 | 19 | — | 1,514 | 0 | Virumaa 209, Võru–Valga–Petserimaa 1,305 |
+| 1923 | 21 | Setu väikemaapidajad | 639 | 0 | Võru–Valga–Petserimaa 639 |
+| 1923 | 25 | Isamaalaste partei (Virumaa) | 175 | 0 | Virumaa 175 |
+
+The seven 1920 entries sum to 2,790 votes and the three 1923 entries to 2,328. The published 1920 results allocate all 100 seats to other entries, and the 1923 mandate table confirms zero seats for the three rows. The revised 1923 comparison preserves the district totals. Snapshot row 24, *Maarahva partei (Harjumaa)*, received its 175 votes in Harjumaa, while row 25 received all 175 in Virumaa. The two rows correspond to rows 26 and 27 in the revised comparison and both had zero seats. [*Päevaleht*, 17 December 1920, p. 4](https://dea.digar.ee/?a=is&oid=paevalehtew19201217&type=staticpdf#page=4) · [*II Riigikogu valimised* (1923), pp. 70–71](https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59) · [*II Riigikogu valimised* (1923), pp. 74–75](https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/62) · [*III Riigikogu valimised* (1927), table 4, scan p. 36](https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/36)
+
+For 1920, the National Archives catalogues a *Juudi vähemusrahvus* nomination consistent with row 15 and another nomination under a similar heading. The link between that second file and row 16 remains uncertain, as does any common organizational identity. Row 17 has a separate *Kristlik rühm* nomination, and the contemporary press lists it separately from *Kristlik Rahvaerakond*. [ERA.80.1.98, 7–12 October 1920](https://ais.ra.ee/et/description-unit/view?id=110700493028) · [ERA.80.1.25, 7–12 October 1920](https://ais.ra.ee/et/description-unit/view?id=110700492955) · [ERA.80.1.87, 13 October 1920](https://ais.ra.ee/et/description-unit/view?id=110700493017) · [*Põhja Kodu*, 23 November 1920, scan p. 2](https://dea.digar.ee/?a=d&d=pohjakodu19201123.1.2)
+
+For 1923, the National Archives catalogues the *Setu väikemaapidajad* nomination in Võru–Valga–Petserimaa and separate nominations for the two 175-vote lists. A Ministry of the Interior association file also bears the name *Isamaalaste partei*. Its dates describe the file. The original registration, founding date, affiliations and any legal continuity remain unverified. [ERA.80.2.192, 20–29 March 1923](https://ais.ra.ee/et/description-unit/view?id=110700493811) · [ERA.80.2.65, 20 March 1923](https://ais.ra.ee/et/description-unit/view?id=110700493684) · [ERA.80.2.141, 14–20 March 1923](https://ais.ra.ee/et/description-unit/view?id=110700493760) · [ERA.14.11.456, 26 February 1923–29 March 1929](https://ais.ra.ee/et/description-unit/view?id=110701982606)
+
 ## Licensing
 
 By contributing, you agree to license your original work under [MITNC-1.0](../LICENSE). For third-party material, verify redistribution rights, cite the source and preserve its license and required notices.
