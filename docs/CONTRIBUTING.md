@@ -40,9 +40,22 @@ Open an issue with the ID and evidence, or commit a fix on a branch and open a p
 
 In September 1920 the second nationwide farmers’ congress approved a plan for county representative bodies and a national coordinating body. It also voted to contest the Riigikogu election with its own list. A Ministry of the Interior file documents a local *Põllumeeste Kogu* in Asuküla as early as March 1920. The date of national legal registration remains unverified. [Kaja, 28 September 1920, p. 2](https://dea.digar.ee/?a=is&oid=kaja19200928-1.2.5&type=logicalsectionpdf) · [Postimees, 29 September 1920, p. 2, agenda items 3–4](https://dea.digar.ee/?a=d&d=postimeesew19200929.2.9) · [National Archives, ERA.14.18.19](https://ais.ra.ee/et/description-unit/view?id=110701982714)
 
+| Election | Label in the snapshot | Votes | Seats | Primary source |
+| --- | --- | ---: | ---: | --- |
+| 1920 | Põllumeeste kogud | 97,825 | 21 | [*Päevaleht*, 17 December 1920, p. 4](https://dea.digar.ee/?a=is&oid=paevalehtew19201217&type=staticpdf#page=4) · [*II Riigikogu valimised* (1923), pp. 70–71, 1920 comparison](https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59) |
+| 1923 | Põllumeeste kogud | 99,226 | 23 | [*II Riigikogu valimised* (1923), pp. 74–75](https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/62) |
+| 1926 | Põllumeeste kogud | 111,960 | 23 | [*III Riigikogu valimised* (1927), p. 20](https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/19) |
+| 1929 | Põllumeeste kogud | 116,715 | 24 | [*IV Riigikogu valimised* (1929), p. 22](https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/21) |
+
 On 26 January 1932, the Põllumeeste kogud and Põllumeeste, asunikkude ja väikemaapidajate koondus parliamentary groups announced their merger into one group and their intention to form a common party. The Riigikogu’s historical account confirms that the parties merged before the election. On 19 March, *Maaleht* reported the registration of the joint group’s second Virumaa candidate list. The official returns give the joint electoral group, *Põllumeeste kogud ja põllumeeste, asunikkude ning väikemaapidajate koondus*, **199,035 votes and 42 seats**. [IV Riigikogu, sitting 215, item 7, p. 3688 (PDF p. 20)](https://www.digar.ee/arhiiv/et/download/116171#page=20) · [V Riigikogu, overview](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/v-riigikogu-koosseis/#ulevaade) · [Maaleht, 19 March 1932, p. 3](https://dea.digar.ee/?a=is&oid=maalehtpre19320319&type=staticpdf#page=3) · [1932 election report, table 4, p. 51, first row](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/41)
 
 *Pärnumaa Teataja* reported that the charter of *Põllumeeste ühing* was registered on 21 January 1932. A link to the united organization in ERA.14.18.272 remains unverified. The Ministry of the Interior file spans 29 February to 19 March 1932 and has no public scan. The united organization’s certified registration date, original registered name and number remain unknown. The strongest register lead is the 1923–1940 register of closed associations, whose pages were unavailable through Saaga. [Pärnumaa Teataja, 5 April 1932, p. 2](https://dea.digar.ee/?a=is&oid=parnumaateataja19320405&type=staticpdf#page=2) · [National Archives, ERA.14.18.272](https://ais.ra.ee/et/description-unit/view?id=110701983301) · [National Archives, ERA.14.2.1375f](https://ais.ra.ee/et/description-unit/view?id=110250419160)
+
+The official 1932 return lists Põllumeeste ühing separately from the joint Põllumeeste kogud ticket. The association registration discussed above has no verified link to that electoral list. [*V Riigikogu valimised* (1932), national allocation, p. 12](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/14) · [district summary, scan p. 41](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/41)
+
+| Election | Label in the snapshot | Votes | Seats | Primary source |
+| --- | --- | ---: | ---: | --- |
+| 1932 | Põllumeeste ühing | 4,453 | 0 | [*V Riigikogu valimised* (1932), scan p. 41](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/41) |
 
 On 18 May 1933, the Riigikogu recorded the formation of a separate Põllumeeste kogud parliamentary group. [V Riigikogu, sitting 58, item 1, p. 727 (viewer p. 619)](https://www.digar.ee/viewer/et/nlib-digar:263423/246567/page/619)
 
@@ -247,6 +260,15 @@ The 1923 and 1926 nomination files document the electoral labels. A March 1928 e
 
 March 1932 press coverage and separate nomination records document the two tickets. Their vote and seat figures cover each complete ticket. December press coverage refers to the league and the *Vene rühm* in a parliamentary context. The original coalition agreements, any legal merger and vote totals for the component organizations remain unverified. [Postimees, 5 March 1932, p. 2](https://dea.digar.ee/?a=d&d=postimeesew19320305.2.24) · [Postimees, 23 March 1932, p. 2](https://dea.digar.ee/?a=d&d=postimeesew19320323.2.20) · [ERA.80.5.104, 16 March–21 April 1932](https://ais.ra.ee/et/description-unit/view?id=110700564737) · [ERA.80.5.130, 4–22 March 1932](https://ais.ra.ee/et/description-unit/view?id=110700564844) · [Päevaleht, 22 December 1932, p. 4](https://dea.digar.ee/?a=d&d=paevalehtew19321222.2.18)
 
+## Eesti Sotsiaaldemokraatlik Tööliste Partei
+
+The elected-member notices identify the Social Democratic Workers' Party in both elections. The [Eesti Sotsialistlik Tööliste Partei section](#eesti-sotsialistlik-tööliste-partei) documents the separate 1925 union. [*Riigi Teataja*, 20 December 1920, elected-member notice](https://dea.digar.ee/?a=d&d=AKriigiteataja19201220.2.77) · [*Riigi Teataja*, 31 May 1923, p. 586](https://dea.digar.ee/?a=is&oid=AKriigiteataja19230531&type=staticpdf#page=2)
+
+| Election | Label in the snapshot | Votes | Seats | Primary source |
+| --- | --- | ---: | ---: | --- |
+| 1920 | Sotsiaaldem. | 80,211 | 18 | [*Päevaleht*, 17 December 1920, p. 4](https://dea.digar.ee/?a=is&oid=paevalehtew19201217&type=staticpdf#page=4) · [*II Riigikogu valimised* (1923), pp. 70–71, 1920 comparison](https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59) |
+| 1923 | Eesti sotsiaaldemokraadine tööliste partei | 64,297 | 15 | [*II Riigikogu valimised* (1923), pp. 74–75](https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/62) |
+
 ## Eesti Sotsialistlik Tööliste Partei
 
 At congresses in Tallinn on 9–10 April 1925, Eesti Sotsiaaldemokraatlik Tööliste Partei and Iseseisev Sotsialistlik Tööliste Partei agreed to unite as Eesti Sotsialistlik Tööliste Partei. The National Archives catalogues the resulting party's programme, charter and registration papers under 1925. The legal registration date and the legal fate of the constituent organizations remain unverified. [Kaja, 11 April 1925, PDF p. 3](https://dea.digar.ee/?a=is&oid=kaja19250411-1&type=staticpdf#page=3) · [Ühendus, 18 April 1925, p. 1](https://dea.digar.ee/?a=is&oid=uhendus19250418&type=staticpdf#page=1) · [National Archives, ERA.87.1.3](https://ais.ra.ee/et/description-unit/view?id=110704509374)
@@ -254,6 +276,11 @@ At congresses in Tallinn on 9–10 April 1925, Eesti Sotsiaaldemokraatlik Tööl
 On 4 June 1925, the two parliamentary groups announced their union as the *Eesti sotsialistliku tööliste partei Riigikogu rühm*. Their notice cites resolutions passed at group meetings in May. [II Riigikogu, sitting 236, item 2, p. 903 (PDF p. 2)](https://www.digar.ee/arhiiv/et/download/115492#page=2)
 
 The official report for the 15–17 May 1926 election lists *Eesti sotsialistlik tööliste partei* with 119,914 votes and 24 seats. It lists *Eesti tööliste partei* separately. Keep the report's label in `results.other_lists`. [1926 election report, p. 20](https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/19)
+
+| Election | Label in the snapshot | Votes | Seats | Primary source |
+| --- | --- | ---: | ---: | --- |
+| 1929 | Eesti sotsialistlik tööliste partei | 121,024 | 25 | [*IV Riigikogu valimised* (1929), p. 22](https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/21) |
+| 1932 | Eesti sotsialistlik tööliste partei | 104,835 | 22 | [*V Riigikogu valimised* (1932), national allocation, p. 12](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/14) · [district summary, scan p. 41](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/41) |
 
 ## Eesti Tööliste Partei
 
@@ -325,6 +352,16 @@ The preliminary allocation gave the list **one seat**. The second allocation exc
 January reporting traced the new group to a split in [Eesti Tööerakond](#eesti-tööerakond) and documented talks with the united Rahvaerakond. *Edu* reported charter registration in 1931 and a founding meeting in Tallinn on 6 January 1932. The original register entry, its exact date and legal succession from Eesti Tööerakond remain unverified. [*Postimees*, 19 January 1932, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19320119&type=staticpdf#page=3) · [*Järva Teataja*, 21 January 1932, p. 2](https://dea.digar.ee/?a=is&oid=jarvateatajaew19320121&type=staticpdf#page=2) · [*Edu*, 26 March 1932, p. 4](https://dea.digar.ee/?a=is&oid=edu19320326&type=staticpdf#page=4)
 
 [**Rahvuslik keskerakond**](#rahvuslik-keskerakond) appears separately in the official return with **110,662 votes and 23 mandates**. May 1933 press accounts discussed using the Töökoondus in a proposed reorganization. Implementation and later legal succession remain unverified. [*V Riigikogu valimised* (1932), scan p. 41](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/41) · [*Oma Maa*, 9 May 1933, p. 1](https://dea.digar.ee/?a=d&d=omamaa19330509.1.1) · [*Järva Teataja*, 11 May 1933, p. 3](https://dea.digar.ee/?a=is&oid=jarvateatajaew19330511&type=staticpdf#page=3)
+
+## Eesti demobiliseeritud sõjaväelaste liit
+
+| Election | Label in the snapshot | Votes | Seats | Primary source |
+| --- | --- | ---: | ---: | --- |
+| 1923 | Eesti demobiliseeritud sõjaväelaste liit | 5,670 | 1 | [*II Riigikogu valimised* (1923), pp. 74–75](https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/62) · [*III Riigikogu valimised* (1927), table 4, row 17, scan p. 36](https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/36) |
+
+The gazette assigns the single mandate to Tartumaa. The list received votes in eight districts. The National Archives also catalogues nominations in Tallinn and Viljandimaa, where the final return records zero votes. [*Riigi Teataja*, 31 May 1923, p. 587, entry 100](https://dea.digar.ee/?a=is&oid=AKriigiteataja19230531&type=staticpdf#page=3) · [Tartumaa, ERA.80.2.155, 4–25 March 1923](https://ais.ra.ee/et/description-unit/view?id=110700493774) · [Tallinn, ERA.80.2.48, 3–21 March 1923](https://ais.ra.ee/et/description-unit/view?id=110700493667) · [Viljandimaa, ERA.80.2.171, 5–29 March 1923](https://ais.ra.ee/et/description-unit/view?id=110700493790)
+
+The National Archives catalogues association records dated 8 February 1921–18 July 1932. *Postimees* reported the Tallinn branch's registration in an account of a charter dispute. The original national register entry, a distinct parliamentary group and legal succession remain unverified. [Association file ERA.14.11.234](https://ais.ra.ee/et/description-unit/view?id=110701982153) · [*Postimees*, 8 November 1922, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19221108&type=staticpdf#page=2)
 
 ## Licensing
 
