@@ -302,6 +302,30 @@ The National Archives catalogues 1926 nominations for *Töörahva liit* in Talli
 
 Contemporary accounts described *Töörahva liit* as newly formed during each campaign. The National Archives catalogues minutes of a municipal council group named *Töörahva Liit* in a multi-organization file dated 1923–24. Association registration in either year and institutional or legal continuity between the two entries remain unverified. [*Kaja*, 23 March 1923, p. 2](https://dea.digar.ee/?a=is&oid=kaja19230323-1&type=staticpdf#page=2) · [ERA.949.2.265, 1923–24](https://ais.ra.ee/et/description-unit/view?id=110100560713) · [*Postimees*, 4 March 1926, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19260304&type=staticpdf#page=5) · [*Ühendus*, 10 July 1926, p. 3](https://dea.digar.ee/?a=is&oid=uhendus19260710&type=staticpdf#page=3)
 
+## Rahvuslik töökoondus
+
+**Rahvuslik töökoondus** received **9,597 votes and no final mandates** in the 21–23 May 1932 Riigikogu election. The National Archives catalogues nominations in each of the ten districts. [Riigi Statistika Keskbüroo, *V Riigikogu valimised* (1932), national and district returns, scan p. 41](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/41) · [*Alutaguse Elu*, 26 March 1932, p. 3](https://dea.digar.ee/?a=is&oid=alutaguseelu19320326&type=staticpdf#page=3)
+
+| Electoral district | Votes | National Archives nomination file |
+| --- | ---: | --- |
+| Virumaa | 1,552 | [ERA.80.5.86, 7–18 March 1932](https://ais.ra.ee/et/description-unit/view?id=110700564649) |
+| Järvamaa | 566 | [ERA.80.5.66, 5–18 March 1932](https://ais.ra.ee/et/description-unit/view?id=110700564578) |
+| Tallinn | 2,949 | [ERA.80.5.25, 20 February–30 March 1932](https://ais.ra.ee/et/description-unit/view?id=110700564425) |
+| Harjumaa | 1,063 | [ERA.80.5.38, 7–22 March 1932](https://ais.ra.ee/et/description-unit/view?id=110700564481) |
+| Läänemaa | 307 | [ERA.80.5.49, 6–30 March 1932](https://ais.ra.ee/et/description-unit/view?id=110700564521) |
+| Saaremaa | 173 | [ERA.80.5.58, 6–18 March 1932](https://ais.ra.ee/et/description-unit/view?id=110700564553) |
+| Pärnumaa | 379 | [ERA.80.5.77, 8–18 March 1932](https://ais.ra.ee/et/description-unit/view?id=110700564618) |
+| Viljandimaa | 1,362 | [ERA.80.5.111, 7–30 March 1932](https://ais.ra.ee/et/description-unit/view?id=110700564765) |
+| Tartumaa | 637 | [ERA.80.5.101, 21 February–19 March 1932](https://ais.ra.ee/et/description-unit/view?id=110700564725) |
+| Võru–Valga–Petserimaa | 609 | [ERA.80.5.125, 22 February–22 March 1932](https://ais.ra.ee/et/description-unit/view?id=110700564830) |
+| **National total** | **9,597** | **10 districts** |
+
+The preliminary allocation gave the list **one seat**. The second allocation excluded groups with fewer than two mandates. The list appealed the Election Main Committee's treatment of its votes and seats. *Postimees* reported that the Supreme Court upheld the committee's decision. [*V Riigikogu valimised* (1932), p. 12, allocation table](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/14) · [*Võru Teataja*, 9 June 1932, p. 1](https://dea.digar.ee/?a=is&oid=woruteataja19320609&type=staticpdf#page=1) · [*Päevaleht*, 12 June 1932, p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19320612&type=staticpdf#page=3) · [*Postimees*, 15 June 1932, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19320615&type=staticpdf#page=3)
+
+January reporting traced the new group to a split in [Eesti Tööerakond](#eesti-tööerakond) and documented talks with the united Rahvaerakond. *Edu* reported charter registration in 1931 and a founding meeting in Tallinn on 6 January 1932. The original register entry, its exact date and legal succession from Eesti Tööerakond remain unverified. [*Postimees*, 19 January 1932, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19320119&type=staticpdf#page=3) · [*Järva Teataja*, 21 January 1932, p. 2](https://dea.digar.ee/?a=is&oid=jarvateatajaew19320121&type=staticpdf#page=2) · [*Edu*, 26 March 1932, p. 4](https://dea.digar.ee/?a=is&oid=edu19320326&type=staticpdf#page=4)
+
+[**Rahvuslik keskerakond**](#rahvuslik-keskerakond) appears separately in the official return with **110,662 votes and 23 mandates**. May 1933 press accounts discussed using the Töökoondus in a proposed reorganization. Implementation and later legal succession remain unverified. [*V Riigikogu valimised* (1932), scan p. 41](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/41) · [*Oma Maa*, 9 May 1933, p. 1](https://dea.digar.ee/?a=d&d=omamaa19330509.1.1) · [*Järva Teataja*, 11 May 1933, p. 3](https://dea.digar.ee/?a=is&oid=jarvateatajaew19330511&type=staticpdf#page=3)
+
 ## Licensing
 
 By contributing, you agree to license your original work under [MITNC-1.0](../LICENSE). For third-party material, verify redistribution rights, cite the source and preserve its license and required notices.
